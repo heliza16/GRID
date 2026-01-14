@@ -1,0 +1,50 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: beige;
+    padding: 0;
+    margin: 0;
+}
+
+.tarolo, .tartalom, .fejlec, .lablec{
+    border: 1px solid gray;
+    padding: 10px;
+}
+
+.tarolo{
+    width: 80%;
+    max-width: 1000px;
+    margin: auto; /*a tartalamat középre helyezem*/
+    background-color: aliceblue;
+}
+
+img{
+    width: 100%;
+    border:  1px solid blanchedalmond;
+    border-radius: 10px;
+    padding: 5px;
+
+}
+
+.kep{
+   
+ border:  10px solid blanchedalmond;
+    border-radius: 10px;
+    padding: 10px;
+
+}
+
+.tartalom{
+    display: grid;
+    grid-template-columns: 50% 50%;
+    gap: 10px;
+}
+/* reszponzíz oldal-minden eszközön jól néz ki,jó az elrendezés,jól olvasható*/
+@media sreen and (max-width:600px){
+    .tartalom{
+        grid-template-columns: 50% 50%;
+    }
+
+}
